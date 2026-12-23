@@ -138,7 +138,7 @@ Todo `.md` que Claude cree o modifique de forma sustancial en este repositorio (
 
 ### Ramas de trabajo
 - **Al iniciar cada sesión nueva**, revisar el estado del repositorio (`git status` y `git fetch`) y evaluar si conviene hacer `git pull` antes de empezar (no sobrescribir cambios locales sin confirmar).
-- **Trabajar siempre en una rama propia** (por ejemplo `<usuario>` o `<usuario>/<tema>`), no con commits directos a `main`.
+- **Trabajar siempre en la rama propia** (una por persona, sin crear subramas por tema), no con commits directos a `main`. El tema se indica en los commits.
 - **Revisar Issues abiertos** (si el agente tiene acceso a GitHub, p. ej. con `gh issue list`) al iniciar trabajo o antes de reorganizar ramas/carpetas, para no pasar por alto avisos o coordinación del equipo.
 - **Qué conviene subir a `main`** (criterio equilibrado):
   - **Sí a `main`:** código y firmware probados (o marcados explícitamente como borrador sin probar en hardware), la **versión vigente** de cada modelo/conjunto CAD, y entradas de `bitacora/` que documenten decisiones, pruebas o cambios importantes de diseño (por ejemplo por qué se pasó de v3 a v4 o v5).
