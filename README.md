@@ -6,7 +6,7 @@
 
 Proyecto del **Grupo de Interés en Propulsión (GIP)** de la Universidad de Concepción, Chile. IGNIS es un banco de ensayos bipropelente de **queroseno** y **oxígeno gaseoso (GOX)**, presurizado con nitrógeno. El desarrollo va por fases; hoy está activa la **Fase 1**: sistema de fluidos, presurización y control, con pruebas en frío (agua, aire, N₂ y queroseno).
 
-El documento oficial de la Fase 1 es [`docs/IGNIS_Fase1_Rev1.1.pdf`](docs/IGNIS_Fase1_Rev1.1.pdf). Las reglas de trabajo del repositorio están en [`CLAUDE.md`](CLAUDE.md).
+El documento oficial de la Fase 1 es [`docs/IGNIS_Fase1_Rev1.1.pdf`](docs/IGNIS_Fase1_Rev1.1.pdf). Las reglas de trabajo del repositorio están en [`AGENTS.md`](AGENTS.md).
 
 ## Estructura
 
@@ -14,7 +14,7 @@ El documento oficial de la Fase 1 es [`docs/IGNIS_Fase1_Rev1.1.pdf`](docs/IGNIS_
 |---|---|
 | [`bitacora/`](bitacora/README.md) | Historial del proyecto: una entrada por avance, en orden cronológico. **Empieza aquí.** |
 | [`codigos/`](codigos/README.md) | Programas del ESP32 y la interfaz del banco |
-| [`piezas/`](piezas/README.md) | Piezas impresas, generadores y scripts de Fusion del elemento inyector |
+| [`cad/`](cad/README.md) | Modelos 3D, montajes, referencias (p. ej. extintor), STL y scripts de Fusion |
 | [`docs/`](docs/) | Documento de la Fase 1 y datos del inyector Allison 250 |
 
 ## Estado actual (2026-11-27)
@@ -24,7 +24,7 @@ El documento oficial de la Fase 1 es [`docs/IGNIS_Fase1_Rev1.1.pdf`](docs/IGNIS_
 | Banco: firmware del ESP32 | [`codigos/banco/banco.ino`](codigos/banco/banco.ino) v3 | La v2 se probó integrada con aire hasta ~1,8 bar; la v3 está revisada en sintaxis y sin probar en el hardware |
 | Banco: interfaz | [`codigos/interfaz/banco.html`](codigos/interfaz/banco.html) | Probada con el banco real (v2) y en modo demo (v3) |
 | Proto-tanque | Extintor + cruz 1/4" + adaptador P2 impreso en PETG | Hermético en P2; fuga en la llave de entrada sobre ~1,4 bar |
-| Elemento inyector CNC | [`piezas/elemento_inyector_v5/`](piezas/elemento_inyector_v5/) | Diseñado y verificado en el modelo; sin fabricar |
+| Elemento inyector CNC | [`cad/inyector/elemento_inyector_v5/`](cad/inyector/elemento_inyector_v5/) | Diseñado y verificado en el modelo; sin fabricar |
 
 ## Seguridad
 

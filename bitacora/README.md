@@ -6,7 +6,7 @@
 
 Historial acumulado del trabajo del proyecto. Cada avance es un archivo propio, con la fecha al inicio del nombre (`AAAA-MM-DD_tema.md`), de modo que el orden alfabético es el orden cronológico. Las entradas no se sobrescriben: el historial solo crece. Si algo resulta ser un error, se corrige en una entrada nueva o en una sección de fe de erratas, citando la entrada original.
 
-Código y archivos de fabricación viven fuera de las bitácoras y se referencian con rutas relativas: `../piezas/` (STL y generador) y `../codigos/` (sketches y programas).
+Código y archivos 3D/CAD viven fuera de las bitácoras y se referencian con rutas relativas: `../cad/` (modelos, montajes, STL y generadores; inyector en `../cad/inyector/`) y `../codigos/` (sketches y programas).
 
 ## Índice
 
@@ -20,9 +20,10 @@ Código y archivos de fabricación viven fuera de las bitácoras y se referencia
 | 2026-11-27 | [Interfaz del banco de ensayo](2026-11-27_interfaz_banco.md) | Programa único del ESP32 (presión a 20 Hz + válvula con seguridad local: cierre por pérdida de comunicación y purga por sobrepresión) e interfaz HTML en Chrome con gráfico y grabación a CSV | borrador |
 | 2026-11-27 | [Primera prueba integrada del banco](2026-11-27_primera_prueba_integrada.md) | Compresor + transmisor + solenoide + interfaz, hasta ~1,8 bar; fallas de cableado resueltas (SCL desoldado, cable del driver cortado por dentro); fuga cerca de la válvula de bola sobre 1,4 bar; desconexiones del ESP32 al arrancar el compresor; mejoras propuestas | borrador |
 | 2026-11-27 | [Banco v3 y análisis del video](2026-11-27_banco_v3_y_analisis_video.md) | Firmware v3 con presión filtrada y fijar presión robusto; interfaz con reconexión automática y registro de sesión siempre activo; README raíz y de piezas | borrador |
+| 2026-12-22 | [Reorganización AGENTS.md, CAD y commits](2026-12-22_reorganizacion_agents_y_cad.md) | Adopta `AGENTS.md` + `CLAUDE.md` con `@AGENTS.md` para compatibilidad multi-IA; renombra `piezas/` → `cad/` y agrupa el inyector en `cad/inyector/`; reglas de ramas y commits breves | borrador |
 
 ## Cómo agregar una entrada
 
-1. Crear `AAAA-MM-DD_tema.md` en esta carpeta, con el bloque de firma descrito en `CLAUDE.md`.
+1. Crear `AAAA-MM-DD_tema.md` en esta carpeta, con el bloque de firma descrito en `AGENTS.md`.
 2. Añadir una fila al índice de arriba.
-3. Si hay código o piezas nuevas, guardarlas en `codigos/` o `piezas/` y enlazarlas desde la entrada.
+3. Si hay código o modelos CAD nuevos, guardarlos en `codigos/` o `cad/` y enlazarlos desde la entrada.
