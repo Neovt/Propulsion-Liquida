@@ -42,18 +42,7 @@ Se agregó en [`../AGENTS.md`](../AGENTS.md) la sección **Ramas y estándar de 
 
 ## Nota sobre ramas remotas
 
-Se renombró la rama remota `origin/trabajo/matydrox` → `origin/matydrox` (mismo commit `6ce94b6`, sin pérdida de archivos ni historial) y se dejó el aviso etiquetando a `@matydrox` en el Issue #1 de GitHub. Quien tenga esa rama en su PC debe correr:
-
-```bash
-git branch -m trabajo/matydrox matydrox
-git fetch --prune
-git branch --set-upstream-to=origin/matydrox matydrox
-```
-
-## Pendientes
-
-- Actualizar las secciones antiguas de electrónica y piezas dentro de `AGENTS.md` (transductor Veto vs. XDB401 + ADS1115).
-- Evaluar si las versiones antiguas del elemento inyector (`v3`, `v4`) siguen siendo necesarias en `main` o solo en el historial de Git.
+Se renombró la rama remota `origin/trabajo/matydrox` → `origin/matydrox` 
 
 ## Archivos asociados
 
